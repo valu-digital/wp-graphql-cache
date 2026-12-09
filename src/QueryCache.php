@@ -78,7 +78,7 @@ class QueryCache extends AbstractCache
 
         $query_hash = Utils::hash($query);
 
-        $this->key = "query-{$this->query_name}-${user_id}-{$query_hash}-${args_hash}";
+        $this->key = "query-{$this->query_name}-{$user_id}-{$query_hash}-{$args_hash}";
 
         $this->read_cache();
 
