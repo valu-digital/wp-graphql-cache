@@ -122,7 +122,7 @@ class FieldCache extends AbstractCache
         $query_hash = Utils::hash($this->query);
         $user_id = get_current_user_id();
 
-        $this->key = "field-{$query_name}-${field_name}-${user_id}-{$query_hash}-${args_hash}";
+        $this->key = "field-{$query_name}-{$field_name}-{$user_id}-{$query_hash}-{$args_hash}";
 
         $this->read_cache();
 
